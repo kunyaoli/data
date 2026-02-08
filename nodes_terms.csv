@@ -1,0 +1,79 @@
+termId,name,definition,source
+ISO19650-1:3.1.1,responsibility matrix,"chart that describes the participation by various functions in completing tasks or deliverables
+Note 1 to entry: A responsibility matrix can indicate accountability, consultation and informing, alongside the obligation to complete tasks or deliverables.
+[SOURCE: ISO 37500:2014, 3.16, modified — The word 'roles' has been replaced with 'functions'; the words 'for an outsourcing arrangement' have been removed; Note 1 to entry has been added.]",BS_EN-ISO_19650-1_2018.pdf
+ISO19650-1:3.1.2,space,"limited three-dimensional extent defined physically or notionally
+[SOURCE: ISO 12006-2:2015, 3.1.8]",BS_EN-ISO_19650-1_2018.pdf
+ISO19650-1:3.2.1,actor,"person, organization or organizational unit involved in a construction process
+Note 1 to entry: Organizational units include, but are not limited to, departments, teams.
+Note 2 to entry: In the context of this document, construction processes take place during the delivery phase (3.2.11) and the operational phase (3.2.12).
+[SOURCE: ISO 29481-1:2016, 3.1, modified — The words 'such as a department, team, etc.' have been removed; Note 1 and 2 to entry have been added.]",BS_EN-ISO_19650-1_2018.pdf
+ISO19650-1:3.2.10,life cycle,"life of the asset (3.2.8) from the definition of its requirements to the termination of its use, covering its conception, development, operation, maintenance support and disposal
+[SOURCE: ISO/TS 12911:2012, 3.13, modified — The words 'stages and activities spanning the life of the system' have been replaced with 'life of the asset'; NOTEs 1 and 2 have been removed.]",BS_EN-ISO_19650-1_2018.pdf
+ISO19650-1:3.2.11,delivery phase,"part of the life cycle (3.2.10), during which an asset (3.2.8) is designed, constructed and commissioned
+Note 1 to entry: Delivery phase normally reflects a stage-based approach to a project.",BS_EN-ISO_19650-1_2018.pdf
+ISO19650-1:3.2.12,operational phase,"part of the life cycle (3.2.10), during which an asset (3.2.8) is used, operated and maintained",BS_EN-ISO_19650-1_2018.pdf
+ISO19650-1:3.2.13,trigger event,"planned or unplanned event that changes an asset (3.2.8) or its status during its life cycle (3.2.10), which results in information exchange (3.3.7)
+Note 1 to entry: During the delivery phase (3.2.11), trigger events normally reflect the ends of project stages.",BS_EN-ISO_19650-1_2018.pdf
+ISO19650-1:3.2.14,key decision point,"point in time during the life cycle (3.2.10) when a decision crucial to the direction or viability of the asset (3.2.8) is made
+Note 1 to entry: During a project these generally align with project stages.",BS_EN-ISO_19650-1_2018.pdf
+ISO19650-1:3.2.2,appointment,"agreed instruction for the provision of information (3.3.1) concerning works, goods or services
+Note 1 to entry: This term is used whether or not there is a formal appointment between the parties.",BS_EN-ISO_19650-1_2018.pdf
+ISO19650-1:3.2.3,appointed party,"provider of information (3.3.1) concerning works, goods or services
+Note 1 to entry: A lead appointed party should be identified for each delivery team (3.2.6) but this can be the same organization as one of the task teams (3.2.7).
+Note 2 to entry: This term is used whether or not there is a formal written appointment (3.2.2) in place.",BS_EN-ISO_19650-1_2018.pdf
+ISO19650-1:3.2.4,appointing party,"receiver of information (3.3.1) concerning works, goods or services from a lead appointed party (3.2.3)
+Note 1 to entry: In some countries the appointing party can be termed client (3.2.5), owner or employer but the appointing party is not limited to these functions.
+Note 2 to entry: This term is used whether or not there is a formal appointment (3.2.2) between the parties.",BS_EN-ISO_19650-1_2018.pdf
+ISO19650-1:3.2.5,client,actor (3.2.1) responsible for initiating a project and approving the brief,BS_EN-ISO_19650-1_2018.pdf
+ISO19650-1:3.2.6,delivery team,"lead appointed party (3.2.3) and their appointed parties
+Note 1 to entry: A delivery team can be any size, from one person carrying out all the necessary functions through to complex, multi-layered task teams (3.2.7). The size and structure of each delivery team are in response to the scale and complexity of the asset management or project delivery activities.
+Note 2 to entry: Multiple delivery teams can be appointed simultaneously and/or sequentially in connection with a single asset or project, in response to the scale and complexity of the asset management or project delivery activities.
+Note 3 to entry: A delivery team can consist of multiple task teams from within the lead appointed party’s organization and any appointed parties.
+Note 4 to entry: A delivery team can be assembled by the appointing party (3.2.4) rather than the lead appointed party.",BS_EN-ISO_19650-1_2018.pdf
+ISO19650-1:3.2.7,task team,individuals assembled to perform a specific task,BS_EN-ISO_19650-1_2018.pdf
+ISO19650-1:3.2.8,asset,"item, thing or entity that has potential or actual value to an organization
+[SOURCE: ISO 55000:2014, 3.2.1, modified — Note 1, 2 and 3 to entry have been removed.]",BS_EN-ISO_19650-1_2018.pdf
+ISO19650-1:3.2.9,project information,"information (3.3.1) produced for, or utilized in, a particular project
+[SOURCE: ISO 6707-2:2017, 3.2.3]",BS_EN-ISO_19650-1_2018.pdf
+ISO19650-1:3.3.1,information,"reinterpretable representation of data in a formalized manner suitable for communication, interpretation or processing
+Note 1 to entry: Information can be processed by human or automatic means.
+[SOURCE: IEC 82045-1:2001, 3.1.4, modified — The term has been changed from 'data' to 'information': in the definition, the word 'information' has been replaced with 'data'.]",BS_EN-ISO_19650-1_2018.pdf
+ISO19650-1:3.3.10,project information model,"information model (3.3.8) relating to the delivery phase (3.2.11)
+Abbreviation: PIM
+Note 1 to entry: During the project, the project information model can be used to convey the design intent (sometimes called the design intent model) or the virtual representation of the asset (3.2.8) to be constructed (sometimes called the virtual construction model).",BS_EN-ISO_19650-1_2018.pdf
+ISO19650-1:3.3.11,federation,"creation of a composite information model (3.3.8) from separate information containers (3.3.12)
+Note 1 to entry: The separate information containers used during federation can come from different task teams (3.2.7).",BS_EN-ISO_19650-1_2018.pdf
+ISO19650-1:3.3.12,information container,"named persistent set of information (3.3.1) retrievable from within a file, system or application storage hierarchy
+EXAMPLE Including sub-directory, information file (including model, document, table, schedule), or distinct sub-set of an information file such as a chapter or section, layer or symbol.
+Note 1 to entry: Structured information containers include geometrical models, schedules and databases. Unstructured information containers include documentation, video clips and sound recordings.
+Note 2 to entry: Persistent information exists over a timescale long enough for it to have to be managed, i.e. this excludes transient information such as internet search results.
+Note 3 to entry: Naming of an information container should be according to an agreed naming convention.",BS_EN-ISO_19650-1_2018.pdf
+ISO19650-1:3.3.13,status code,metadata describing the suitability of the content of an information container (3.3.12),BS_EN-ISO_19650-1_2018.pdf
+ISO19650-1:3.3.14,building information modelling,"use of a shared digital representation of a built asset (3.2.8) to facilitate design, construction and operation processes to form a reliable basis for decisions
+Note 1 to entry: Built assets include, but are not limited to, buildings, bridges, roads, process plants.
+Abbreviation: BIM
+[SOURCE: ISO 29481-1:2016, 3.2, modified — The word 'object' has been replaced with 'asset'; the words 'including buildings, bridges, roads, process plants, etc.' have been removed; original Note 1 to entry has been replaced with a new one.]",BS_EN-ISO_19650-1_2018.pdf
+ISO19650-1:3.3.15,common data environment,"agreed source of information (3.3.1) for any given project or asset (3.2.8), for collecting, managing and disseminating each information container (3.3.12) through a managed process
+Note 1 to entry: A CDE workflow describes the processes to be used and a CDE solution can provide the technology to support those processes.
+Abbreviation: CDE",BS_EN-ISO_19650-1_2018.pdf
+ISO19650-1:3.3.16,level of information need,"framework which defines the extent and granularity of information (3.3.1)
+Note 1 to entry: One purpose of defining the level of information need is to prevent delivery of too much information.",BS_EN-ISO_19650-1_2018.pdf
+ISO19650-1:3.3.17,capability,"measure of ability to perform and function
+Note 1 to entry: In the context of this document, this relates to skill, knowledge or expertise to manage information (3.3.1).
+[SOURCE: ISO 6707-1:2017, 3.7.1.11, modified — Note 1 to entry has been added.]",BS_EN-ISO_19650-1_2018.pdf
+ISO19650-1:3.3.18,capacity,"resources available to perform and function
+Note 1 to entry: In the context of this document, this relates to means, resources and procedures to manage information (3.3.1).",BS_EN-ISO_19650-1_2018.pdf
+ISO19650-1:3.3.2,information requirement,"specification for what, when, how and for whom information (3.3.1) is to be produced",BS_EN-ISO_19650-1_2018.pdf
+ISO19650-1:3.3.3,organizational information requirements,"information requirements (3.3.2) in relation to organizational objectives
+Abbreviation: OIR",BS_EN-ISO_19650-1_2018.pdf
+ISO19650-1:3.3.4,asset information requirements,"information requirements (3.3.2) in relation to the operation of an asset (3.2.8)
+Abbreviation: AIR",BS_EN-ISO_19650-1_2018.pdf
+ISO19650-1:3.3.5,project information requirements,"information requirements (3.3.2) in relation to the delivery of an asset (3.2.8)
+Abbreviation: PIR",BS_EN-ISO_19650-1_2018.pdf
+ISO19650-1:3.3.6,exchange information requirements,"information requirements (3.3.2) in relation to an appointment (3.2.2)
+Abbreviation: EIR",BS_EN-ISO_19650-1_2018.pdf
+ISO19650-1:3.3.7,information exchange,act of satisfying an information requirement (3.3.2) or part thereof,BS_EN-ISO_19650-1_2018.pdf
+ISO19650-1:3.3.8,information model,set of structured and unstructured information containers (3.3.12),BS_EN-ISO_19650-1_2018.pdf
+ISO19650-1:3.3.9,asset information model,"information model (3.3.8) relating to the operational phase (3.2.12)
+Abbreviation: AIM",BS_EN-ISO_19650-1_2018.pdf

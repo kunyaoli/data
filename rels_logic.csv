@@ -1,0 +1,53 @@
+subject,modal,action,object,sourceClauseId
+each lead appointed party and appointed party,is,be responsible for,planning for information delivery,ISO19650-1:10.1
+lead appointed party and appointed party,should,formulate,plans in response to information requirements,ISO19650-1:10.1
+plans,should,reflect,scope of appointment within asset life cycle,ISO19650-1:10.1
+each information delivery plan,should,state,how information meets air or eir requirements,ISO19650-1:10.1
+each information delivery plan,should,state,information delivery timing,ISO19650-1:10.1
+each information delivery plan,should,state,information delivery method,ISO19650-1:10.1
+each information delivery plan,should,state,coordination with other appointed parties,ISO19650-1:10.1
+each information delivery plan,should,state,information to be delivered,ISO19650-1:10.1
+each information delivery plan,should,state,responsible party for delivering information,ISO19650-1:10.1
+each information delivery plan,should,state,intended recipient of information,ISO19650-1:10.1
+lead appointed party or appointed party,should,carry out,some planning before appointment,ISO19650-1:10.1
+appointing party,may,require,more detailed planning after appointment,ISO19650-1:10.1
+delivery team,should,perform,additional planning if requirements or team changes,ISO19650-1:10.1
+delivery team,should,review,information management solution before tasks start,ISO19650-1:10.1
+delivery team,should,ensure,appointment conditions prepared and agreed,ISO19650-1:10.1
+delivery team,should,ensure,information management processes are in place,ISO19650-1:10.1
+delivery team,should,ensure,information delivery plan accounts for team capacity,ISO19650-1:10.1
+delivery team,should,ensure,team has appropriate skills and competencies,ISO19650-1:10.1
+delivery team,should,ensure,technology supports information management,ISO19650-1:10.1
+delivery team,should,make allowance,for training in schedule,ISO19650-1:10.1
+information,should,be delivered,through pre-defined information exchanges,ISO19650-1:10.1
+information exchange,may,take place,between appointing and lead appointed parties or between lead appointed parties,ISO19650-1:10.1
+delivery of information,should,be,criterion for completion of project or asset management activity,ISO19650-1:10.1
+each information container,should,be related,to one or more pre-defined information requirements,ISO19650-1:10.1
+information delivery plan,should,be defined,whole project or short and medium term of asset management,ISO19650-1:10.2
+information delivery plan,may,be generated,merging delivery plans for each project or asset management task,ISO19650-1:10.2
+timing of each information delivery,should,be included,each information delivery plan,ISO19650-1:10.2
+responsibility matrix,should,be generated,part of the information delivery planning process in one or more levels of detail,ISO19650-1:10.3
+axes of a responsibility matrix,should,identify,information management functions,ISO19650-1:10.3
+axes of a responsibility matrix,should,identify,"project or asset information management tasks, or information deliverables as appropriate",ISO19650-1:10.3
+content of a responsibility matrix,should,show,appropriate detail relevant to the axes,ISO19650-1:10.3
+federation strategy,should,be developed,during information planning activities,ISO19650-1:10.4
+federation strategy,should,explain,division of information model into information containers,ISO19650-1:10.4
+federation strategy,should,be developed,into information container breakdown structures during detailed planning,ISO19650-1:10.4
+different arrangements of information containers,should,be defined,for different purposes,ISO19650-1:10.4
+arrangements of information containers,should,be proportionate,to complexity of asset or project,ISO19650-1:10.4
+federation strategy and information container breakdown structure,should,be updated,as new task teams are appointed or work nature changes,ISO19650-1:10.4
+information containers,should,be cross-referenced,to task teams,ISO19650-1:10.4
+task team,should,be allocated,one or more information containers,ISO19650-1:10.4
+information container,should,be allocated,to only one task team,ISO19650-1:10.4
+definition of federation strategy and information container breakdown structure,should,be agreed,collaboratively,ISO19650-1:10.4
+definition of federation strategy and information container breakdown structure,should,be owned and managed,by functions understanding strategic approach,ISO19650-1:10.4
+federation strategy and information container breakdown structure,should,be communicated,to all organizations involved,ISO19650-1:10.4
+security implications,should,be considered,when communicating federation strategy or information container breakdown structure,ISO19650-1:10.4
+cde solution and workflow,should,be implemented,to allow information access to authorized users,ISO19650-1:11.1
+solution,may,be implemented,in several ways and using different technologies,ISO19650-1:11.1
+cde solution and workflow,should,enable,development of federated information model,ISO19650-1:11.1
+security and information quality,should,be considered and integrated,into cde definition/proposals,ISO19650-1:11.1
+issues in information model,should,be avoided,during production of information,ISO19650-1:11.1
+generic information,should,be used,before final product selection/manufacturing,ISO19650-1:11.1
+generic information,should,be replaced,by specific information when available,ISO19650-1:11.1
+rights relating to information,should,be governed,by agreements between relevant parties,ISO19650-1:11.1
